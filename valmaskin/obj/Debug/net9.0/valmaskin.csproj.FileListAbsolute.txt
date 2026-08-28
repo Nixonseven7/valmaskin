@@ -1,0 +1,14 @@
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\valmaskin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\valmaskin.AssemblyInfoInputs.cache
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\valmaskin.AssemblyInfo.cs
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\valmaskin.csproj.CoreCompileInputs.cache
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\bin\Debug\net9.0\valmaskin.exe
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\bin\Debug\net9.0\valmaskin.deps.json
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\bin\Debug\net9.0\valmaskin.runtimeconfig.json
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\bin\Debug\net9.0\valmaskin.dll
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\bin\Debug\net9.0\valmaskin.pdb
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\valmaskin.dll
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\refint\valmaskin.dll
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\valmaskin.pdb
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\valmaskin.genruntimeconfig.cache
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\ref\valmaskin.dll
