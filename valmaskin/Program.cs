@@ -80,7 +80,7 @@ Console.WriteLine("försten först:" + förstenförst);
 Console.WriteLine("heliga-partiet:" + heligapartiet);
 Console.WriteLine("demonpartiet:" + demonpartiet);
 Console.WriteLine("diktaturiska demokraterna:" + diktaturiskademokraterna);
-Console.WriteLine("blankt" + blankt);
+Console.WriteLine("blankt:" + blankt);
 
 
 Console.ReadLine();

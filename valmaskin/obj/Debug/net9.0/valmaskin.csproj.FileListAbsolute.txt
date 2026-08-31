@@ -12,3 +12,4 @@ C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net
 C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\valmaskin.pdb
 C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\valmaskin.genruntimeconfig.cache
 C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\ref\valmaskin.dll
+C:\Users\nixon.berglindstran\Desktop\skol code\valmaskin\valmaskin\obj\Debug\net9.0\valmaskin.sourcelink.json

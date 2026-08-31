@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("valmaskin")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a7871562427bfed9a638189f31fd4f771fc7ec7c")]
 [assembly: System.Reflection.AssemblyProductAttribute("valmaskin")]
 [assembly: System.Reflection.AssemblyTitleAttribute("valmaskin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
